@@ -1,0 +1,19 @@
+go build - compiles a bunch of go source code files
+go build main.go
+this will create a new file named main
+then run ./main
+it will print out the compiled build
+
+to run a code
+go run main.go 
+it will show the output instantly
+
+
+types of packages
+executable - generates a file that we can run
+reusable - code used as 'helpers'. good place to put reusable logic
+
+package main is special
+
+
+Use := for initializing variable only, just use = on changing the variable
